@@ -1,0 +1,447 @@
+[
+  {
+    "kind": "slides",
+    "title": "Spaces for Expression",
+    "slug": "spaces-for-expression",
+    "image": "/images/7.webp",
+    "body": "",
+    "category": "",
+    "position": 0
+  },
+  {
+    "kind": "slides",
+    "title": "The Art of Movement",
+    "slug": "the-art-of-movement",
+    "image": "/images/50.webp",
+    "body": "",
+    "category": "",
+    "position": 1
+  },
+  {
+    "kind": "slides",
+    "title": "The Sound of Heritage",
+    "slug": "the-sound-of-heritage",
+    "image": "/images/36.webp",
+    "body": "",
+    "category": "",
+    "position": 2
+  },
+  {
+    "kind": "slides",
+    "title": "Creative Encounters",
+    "slug": "creative-encounters",
+    "image": "/images/41.webp",
+    "body": "",
+    "category": "",
+    "position": 3
+  },
+  {
+    "kind": "pages",
+    "title": "A Home for Art. A Space for Culture.",
+    "slug": "about",
+    "image": "/images/7.webp",
+    "body": "Jagannatha Centre for Art & Culture brings artists, students and audiences together in Mysuru. At Aaroha Academy, weekly classes carry musical and dance traditions forward. On stage and in workshops, visitors can experience the arts together.",
+    "category": "The JCAC Experience",
+    "position": 4
+  },
+  {
+    "kind": "pages",
+    "title": "Dr. M Jagannath Shenoi",
+    "slug": "about/founder",
+    "image": "/images/2.webp",
+    "body": "“It is with immense joy and pride that I dedicate the JCAC Jagannatha Centre for Art and Culture to our Mysuru.”",
+    "category": "Managing Partner, Mangalore Ganesh Beedi Works · Chairman, Silent Shores Resorts & Spa",
+    "position": 5
+  },
+  {
+    "kind": "pages",
+    "title": "Vision & Mission",
+    "slug": "about/vision",
+    "image": "/images/45.webp",
+    "body": "The founder envisions a closer community through the arts. The centre supports this purpose by making space for creative practice, teaching and public performances.",
+    "category": "Our vision",
+    "position": 6
+  },
+  {
+    "kind": "courses",
+    "title": "Kathak",
+    "slug": "kathak",
+    "image": "/images/30.webp",
+    "body": "Vid. Mysore B Nagaraj\nAge 8+ · Saturday & Sunday · 6:30–8:30 am or 4–6 pm\n₹2,500 monthly, conditions apply. Contact Aaroha for availability.",
+    "category": "Dance",
+    "position": 7
+  },
+  {
+    "kind": "courses",
+    "title": "Bharatanatyam",
+    "slug": "bharatanatyam",
+    "image": "/images/27.webp",
+    "body": "Dr. Kripa Phadke\nAge 6+ · Wednesday & Thursday · 3:30–4:30 pm (homemakers) or 5–6 pm\n₹2,500 monthly, conditions apply. Contact Aaroha for availability.",
+    "category": "Dance",
+    "position": 8
+  },
+  {
+    "kind": "courses",
+    "title": "Hindustani Vocal",
+    "slug": "hindustani-vocal",
+    "image": "/images/29.webp",
+    "body": "Vid. Nithin Rajaram Shastry\nAge 8+ · Monday & Thursday · 5–6 pm\n₹2,500 monthly, conditions apply. Contact Aaroha for availability.",
+    "category": "Music",
+    "position": 9
+  },
+  {
+    "kind": "courses",
+    "title": "Carnatic Vocal",
+    "slug": "carnatic-vocal",
+    "image": "/images/34.webp",
+    "body": "Vid. N R Prashanth\nAge 8+ · Monday & Thursday · 5–6 pm\n₹2,500 monthly, conditions apply. Contact Aaroha for availability.",
+    "category": "Music",
+    "position": 10
+  },
+  {
+    "kind": "courses",
+    "title": "Sugama Sangeet",
+    "slug": "sugama-sangeet",
+    "image": "/images/32.webp",
+    "body": "Vid. Sunitha Chandrakumar\nAge 8+ · Tuesday · 5:30–6:30 pm\n₹1,750 monthly, conditions apply. Contact Aaroha for availability.",
+    "category": "Music",
+    "position": 11
+  },
+  {
+    "kind": "courses",
+    "title": "Flute",
+    "slug": "flute",
+    "image": "/images/28.webp",
+    "body": "Vid. Samrudh K S\nAge 6+ · Tuesday & Friday · 5–6 pm\n₹2,500 monthly, conditions apply. Contact Aaroha for availability.",
+    "category": "Music",
+    "position": 12
+  },
+  {
+    "kind": "courses",
+    "title": "Tabla",
+    "slug": "tabla",
+    "image": "/images/33.webp",
+    "body": "Pt. Ramesh Dhannur\nAge 8+ · Monday & Thursday · 5–6 pm\n₹2,500 monthly, conditions apply. Contact Aaroha for availability.",
+    "category": "Music",
+    "position": 13
+  },
+  {
+    "kind": "courses",
+    "title": "Keyboard",
+    "slug": "keyboard",
+    "image": "/images/31.webp",
+    "body": "Faculty to be confirmed\nAge 5+ · Sunday · 4–6 pm\n₹2,500 monthly, conditions apply. Contact Aaroha for availability.",
+    "category": "Music",
+    "position": 14
+  },
+  {
+    "kind": "spaces",
+    "title": "Vedika Auditorium",
+    "slug": "vedika-auditorium",
+    "image": "/images/13.webp",
+    "body": "An indoor stage for music and theatre at the centre.",
+    "category": "Indoor stage",
+    "position": 15
+  },
+  {
+    "kind": "spaces",
+    "title": "Amphitheatre",
+    "slug": "amphitheatre",
+    "image": "/images/19.webp",
+    "body": "A stepped outdoor space where audiences gather around the performers.",
+    "category": "Open air",
+    "position": 16
+  },
+  {
+    "kind": "spaces",
+    "title": "Arterra Cafe",
+    "slug": "arterra-cafe",
+    "image": "/images/51.webp",
+    "body": "A place to meet over coffee between classes and performances.",
+    "category": "Café",
+    "position": 17
+  },
+  {
+    "kind": "festivals",
+    "title": "Uttarayana",
+    "slug": "uttarayana",
+    "image": "/images/45.webp",
+    "body": "23–27 January 2026 · The programme brought the community together for a drum jam.",
+    "category": "Festival archive",
+    "position": 18
+  },
+  {
+    "kind": "exhibitions",
+    "title": "Temple of Light",
+    "slug": "temple-of-light",
+    "image": "/images/37.webp",
+    "body": "Architectural drawings by Peter Rich, exhibited at JCAC.",
+    "category": "Exhibition archive",
+    "position": 19
+  },
+  {
+    "kind": "pages",
+    "title": "Privacy Policy",
+    "slug": "privacy-policy",
+    "image": "/images/22.webp",
+    "body": "Submitted details are stored in Supabase for authorised administrators to handle your request, registration or newsletter subscription. Contact the centre to request correction, deletion or withdrawal. The map on the contact page connects to Google.",
+    "category": "JCAC",
+    "position": 20
+  },
+  {
+    "kind": "pages",
+    "title": "Terms & Conditions",
+    "slug": "terms-and-conditions",
+    "image": "/images/21.webp",
+    "body": "Please confirm fees and availability with JCAC. Enquiries do not reserve a place. External booking providers manage their own terms. Obtain permission before reusing photographs.",
+    "category": "JCAC",
+    "position": 21
+  },
+  {
+    "kind": "workshops",
+    "title": "Ballet workshop",
+    "slug": "ballet-workshop",
+    "image": "/images/40.webp",
+    "body": "From the JCAC gallery · Past workshop. Registration closed.",
+    "category": "Workshop archive",
+    "position": 22
+  },
+  {
+    "kind": "workshops",
+    "title": "Bharatanatyam workshop",
+    "slug": "bharatanatyam-workshop",
+    "image": "/images/47.webp",
+    "body": "From the JCAC gallery · Past workshop. Registration closed.",
+    "category": "Workshop archive",
+    "position": 23
+  },
+  {
+    "kind": "workshops",
+    "title": "Children’s theatre workshop",
+    "slug": "children-s-theatre-workshop",
+    "image": "/images/41.webp",
+    "body": "From the JCAC gallery · Past workshop. Registration closed.",
+    "category": "Workshop archive",
+    "position": 24
+  },
+  {
+    "kind": "workshops",
+    "title": "Pichwai painting workshop",
+    "slug": "pichwai-painting-workshop",
+    "image": "/images/52.webp",
+    "body": "From the JCAC gallery · Past workshop. Registration closed.",
+    "category": "Workshop archive",
+    "position": 25
+  },
+  {
+    "kind": "workshops",
+    "title": "Creative learning with Bram Studio",
+    "slug": "creative-learning-with-bram-studio",
+    "image": "/images/38.webp",
+    "body": "From the JCAC gallery · Past workshop. Registration closed.",
+    "category": "Workshop archive",
+    "position": 26
+  },
+  {
+    "kind": "events",
+    "title": "Uttarayana 2026",
+    "slug": "uttarayana",
+    "image": "/images/45.webp",
+    "body": "JCAC · A celebration of the arts in Mysuru.",
+    "category": "Festivals",
+    "position": 27,
+    "starts": "2026-01-23T00:00:00+05:30",
+    "booking": "closed"
+  },
+  {
+    "kind": "events",
+    "title": "World Music Day Celebration",
+    "slug": "world-music-day",
+    "image": "/images/13.webp",
+    "body": "21 June 2025 · Auditorium",
+    "category": "Music",
+    "position": 28,
+    "starts": "2025-06-21T00:00:00+05:30",
+    "booking": "closed"
+  },
+  {
+    "kind": "gallery",
+    "title": "Aaroha Kathak class",
+    "slug": "aaroha-kathak-class",
+    "image": "/images/50.webp",
+    "body": "",
+    "category": "Dance",
+    "position": 29
+  },
+  {
+    "kind": "gallery",
+    "title": "Ananya Prasad on rowing",
+    "slug": "ananya-prasad-on-rowing",
+    "image": "/images/39.webp",
+    "body": "",
+    "category": "Theatre",
+    "position": 30
+  },
+  {
+    "kind": "gallery",
+    "title": "Arterra Cafe",
+    "slug": "arterra-cafe",
+    "image": "/images/51.webp",
+    "body": "",
+    "category": "Architecture",
+    "position": 31
+  },
+  {
+    "kind": "gallery",
+    "title": "Ballet workshop",
+    "slug": "ballet-workshop",
+    "image": "/images/40.webp",
+    "body": "",
+    "category": "Workshops",
+    "position": 32
+  },
+  {
+    "kind": "gallery",
+    "title": "Bharatanatyam workshop",
+    "slug": "bharatanatyam-workshop",
+    "image": "/images/47.webp",
+    "body": "",
+    "category": "Dance",
+    "position": 33
+  },
+  {
+    "kind": "gallery",
+    "title": "Children’s theatre workshop",
+    "slug": "children-s-theatre-workshop",
+    "image": "/images/41.webp",
+    "body": "",
+    "category": "Theatre",
+    "position": 34
+  },
+  {
+    "kind": "gallery",
+    "title": "Uttarayana drum jam",
+    "slug": "uttarayana-drum-jam",
+    "image": "/images/45.webp",
+    "body": "",
+    "category": "Festivals",
+    "position": 35
+  },
+  {
+    "kind": "gallery",
+    "title": "Pt. Venkatesh Kumar in concert",
+    "slug": "pt-venkatesh-kumar-in-concert",
+    "image": "/images/49.webp",
+    "body": "",
+    "category": "Music",
+    "position": 36
+  },
+  {
+    "kind": "gallery",
+    "title": "Kala Saptami · Carnatic music",
+    "slug": "kala-saptami-carnatic-music",
+    "image": "/images/44.webp",
+    "body": "",
+    "category": "Music",
+    "position": 37
+  },
+  {
+    "kind": "gallery",
+    "title": "Kala Saptami · Kathakali",
+    "slug": "kala-saptami-kathakali",
+    "image": "/images/48.webp",
+    "body": "",
+    "category": "Festivals",
+    "position": 38
+  },
+  {
+    "kind": "gallery",
+    "title": "Piano jam with Frank Herrgott",
+    "slug": "piano-jam-with-frank-herrgott",
+    "image": "/images/35.webp",
+    "body": "",
+    "category": "Music",
+    "position": 39
+  },
+  {
+    "kind": "gallery",
+    "title": "Pichwai painting workshop",
+    "slug": "pichwai-painting-workshop",
+    "image": "/images/52.webp",
+    "body": "",
+    "category": "Workshops",
+    "position": 40
+  },
+  {
+    "kind": "gallery",
+    "title": "Sanjyotha School of Music",
+    "slug": "sanjyotha-school-of-music",
+    "image": "/images/36.webp",
+    "body": "",
+    "category": "Music",
+    "position": 41
+  },
+  {
+    "kind": "gallery",
+    "title": "Savirada Sharanavva",
+    "slug": "savirada-sharanavva",
+    "image": "/images/46.webp",
+    "body": "",
+    "category": "Theatre",
+    "position": 42
+  },
+  {
+    "kind": "gallery",
+    "title": "Temple of Light · Peter Rich",
+    "slug": "temple-of-light-peter-rich",
+    "image": "/images/37.webp",
+    "body": "",
+    "category": "Exhibitions",
+    "position": 43
+  },
+  {
+    "kind": "gallery",
+    "title": "Vedika Auditorium",
+    "slug": "vedika-auditorium",
+    "image": "/images/13.webp",
+    "body": "",
+    "category": "Architecture",
+    "position": 44
+  },
+  {
+    "kind": "gallery",
+    "title": "METF Annual Festival",
+    "slug": "metf-annual-festival",
+    "image": "/images/42.webp",
+    "body": "",
+    "category": "Festivals",
+    "position": 45
+  },
+  {
+    "kind": "gallery",
+    "title": "Creative learning with Bram Studio",
+    "slug": "creative-learning-with-bram-studio",
+    "image": "/images/38.webp",
+    "body": "",
+    "category": "Workshops",
+    "position": 46
+  },
+  {
+    "kind": "gallery",
+    "title": "Sculpture at JCAC",
+    "slug": "sculpture-at-jcac",
+    "image": "/images/22.webp",
+    "body": "",
+    "category": "Architecture",
+    "position": 47
+  },
+  {
+    "kind": "gallery",
+    "title": "JCAC Mysuru",
+    "slug": "jcac-mysuru",
+    "image": "/images/21.webp",
+    "body": "",
+    "category": "Architecture",
+    "position": 48
+  }
+]

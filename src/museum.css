@@ -1,0 +1,1031 @@
+.museum-pages {
+  padding-top: var(--bar);
+  min-height: 85vh;
+  --pine: var(--forest);
+  --accent: var(--forest);
+  --line: var(--hair);
+  --mist: var(--stone);
+  --leaf: var(--forest);
+  --sage: var(--champagne);
+  --muted: var(--sub);
+}
+.museum-pages .folio,
+.heritage-page .folio {
+  padding: clamp(50px, 5vw, 90px) var(--edge);
+  scroll-margin-top: var(--bar);
+}
+.folio,
+.academy-cover {
+  animation: appear 0.55s ease-out;
+}
+.folio img,
+.academy-cover img,
+.panorama {
+  width: 100%;
+  object-fit: cover;
+}
+.folio figure {
+  margin: 0;
+  overflow: hidden;
+}
+.folio > * {
+  min-width: 0;
+}
+.folio :is(h1, h2, h3),
+.academy-cover h1 {
+  font-family: var(--serif);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  margin: 15px 0 22px;
+  overflow-wrap: anywhere;
+  color: inherit;
+}
+.folio h1,
+.academy-cover h1 {
+  font-size: clamp(60px, 6.6vw, 128px);
+}
+.folio h2,
+.heritage-page .folio h2 {
+  font-size: clamp(44px, 4.55vw, 84px);
+  margin: 15px 0 24px;
+}
+.folio h3 {
+  font-size: clamp(28px, 2.6vw, 48px);
+}
+.folio em {
+  color: inherit;
+}
+.folio p,
+.heritage-page .folio p,
+.academy-cover p {
+  font-size: clamp(15px, 1.15vw, 19px);
+  line-height: 1.7;
+  max-width: 56ch;
+  margin: 14px 0 22px;
+  white-space: pre-line;
+}
+.folio small {
+  font:
+    650 11px/1.45 "Manrope Variable",
+    sans-serif;
+  letter-spacing: 0.15em;
+}
+.flow,
+.title-line,
+.stepper,
+.academy-nav,
+.month-nav,
+.jump {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.title-line,
+.month-nav {
+  justify-content: space-between;
+  margin-bottom: 26px;
+}
+.title-line h2,
+.heritage-page .title-line h2 {
+  margin-bottom: 0;
+}
+.jump {
+  display: inline-flex;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--antique);
+  padding-block: 8px;
+  transition: 0.35s;
+}
+.jump svg {
+  transition: transform 0.4s;
+}
+.jump:hover svg,
+.atelier a:hover svg {
+  transform: translate(3px, -3px);
+}
+.folio a:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.folio a:hover .jump,
+.jump:hover {
+  border-color: currentColor;
+}
+.folio :focus-visible {
+  outline: 3px solid var(--antique);
+  outline-offset: 3px;
+}
+.founder-piece,
+.side-by-side,
+.mission,
+.school-grid,
+.music-index,
+.dances article,
+.portfolio,
+.pair > div,
+.atelier-full a {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 6vw;
+}
+.founder-piece {
+  grid-template-columns: 38fr 55fr;
+  background: var(--cream);
+}
+.founder-piece > img {
+  height: clamp(320px, 32vw, 570px);
+  object-fit: contain;
+  object-position: center bottom;
+  background: linear-gradient(140deg, var(--ivory), var(--stone));
+}
+.founder-piece > div {
+  padding-left: 5vw;
+  border-left: 1px solid var(--champagne);
+}
+.founder-piece blockquote {
+  font: italic 500 clamp(24px, 2.1vw, 42px)/1.2 var(--serif);
+  margin: 22px 0;
+  position: relative;
+  max-width: 43ch;
+}
+.founder-piece blockquote:before {
+  content: "“";
+  position: absolute;
+  right: 102%;
+  color: var(--champagne);
+  font: 80px/0.85 var(--serif);
+}
+.founder-piece div > p {
+  font-size: 13px !important;
+  margin: 6px 0 !important;
+}
+.founder-piece img,
+.folio .panorama,
+.story-lead > img,
+.portfolio img {
+  animation: unveil 0.8s ease-out;
+}
+@keyframes unveil {
+  from {
+    clip-path: inset(0 0 14%);
+    opacity: 0.3;
+  }
+  to {
+    clip-path: inset(0);
+    opacity: 1;
+  }
+}
+.architecture-stage {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: clamp(410px, 33vw, 630px);
+}
+.room-frame {
+  position: absolute;
+  inset: 0 28% 0 0;
+  transition: opacity 0.9s;
+}
+.room-frame img {
+  height: 100%;
+}
+.room-frame[aria-hidden="true"],
+.music-index figure[aria-hidden="true"] {
+  opacity: 0;
+}
+.room-note,
+.mission,
+.music-piece,
+.fest,
+.vedika-auditorium,
+.pair article:first-child,
+.academy-cover,
+.join-piece > div:first-child {
+  background: var(--deep);
+  color: var(--ivory);
+}
+.room-note {
+  width: 38%;
+  position: relative;
+  padding: 3vw;
+}
+.room-note small,
+.mission h2,
+.music-piece small,
+.fest small,
+.vedika-auditorium small,
+.pair article:first-child small,
+.academy-cover em,
+.join-piece > div:first-child em {
+  color: var(--champagne);
+}
+.stepper {
+  margin-top: 22px;
+  font-size: 12px;
+  gap: 14px;
+}
+.stepper progress {
+  width: 30%;
+  height: 3px;
+  accent-color: var(--champagne);
+}
+.stepper button,
+.month-nav button {
+  padding: 9px;
+  border-radius: 50%;
+  border: 1px solid var(--antique);
+}
+.atelier-sample {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 24px 4vw;
+}
+.atelier-sample > a:first-child {
+  grid-row: span 2;
+}
+.atelier-sample > a:first-child img {
+  aspect-ratio: 1.6;
+}
+.atelier-sample > a:first-child figure {
+  margin-bottom: 18px;
+}
+.atelier-sample > a:not(:first-child) {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  align-items: center;
+  gap: 20px;
+}
+.atelier-sample > a:not(:first-child) img {
+  height: 100%;
+  aspect-ratio: 1.1;
+}
+.atelier-sample h3,
+.heritage-page .atelier h3 {
+  font-size: clamp(24px, 2.1vw, 40px);
+  margin: 9px 0;
+}
+.atelier-sample > a:last-child {
+  margin-left: 2vw;
+}
+.pair,
+.course-info:nth-child(even),
+.arterra-cafe,
+.archive-piece,
+.contact-piece form {
+  background: var(--stone);
+}
+.pair > div {
+  gap: 2vw;
+  align-items: stretch;
+}
+.pair article {
+  background: var(--cream);
+}
+.pair article > div {
+  padding: 26px 3vw;
+}
+.pair article img {
+  aspect-ratio: 2.05;
+}
+.pair article h3,
+.heritage-page .pair h3 {
+  margin: 8px 0;
+}
+.pair article p {
+  font-size: 15px !important;
+}
+.photo-wall {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, clamp(160px, 15vw, 300px));
+  gap: 10px;
+}
+.photo-wall a {
+  position: relative;
+  overflow: hidden;
+}
+.photo-wall a:first-child {
+  grid-row: span 2;
+}
+.photo-wall a:nth-child(2) {
+  grid-column: span 2;
+}
+.photo-wall img {
+  height: 100%;
+  transition: transform 0.65s;
+}
+.photo-wall a:hover img {
+  transform: scale(1.045);
+}
+.photo-wall span {
+  position: absolute;
+  inset: auto 0 0;
+  background: linear-gradient(transparent, #082f25ed);
+  color: var(--cream);
+  padding: 44px 14px 15px;
+  font-size: 13px;
+  transition: transform 0.4s;
+}
+.photo-wall a:hover span {
+  transform: translateY(-4px);
+}
+.heritage-page .join-piece {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.join-piece > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 4vw;
+}
+.join-piece > img {
+  height: 100%;
+  min-height: 300px;
+}
+.heritage-page .join-piece h2 {
+  font-size: clamp(38px, 3.55vw, 70px);
+  margin: 0;
+}
+.museum-pages .page-title {
+  padding-bottom: 32px;
+}
+.page-title h1 {
+  margin-bottom: 12px;
+}
+.page-title + section.listings,
+.museum-pages .listings {
+  padding-top: 0;
+}
+.panorama {
+  max-height: 54vh;
+  display: block;
+  margin-bottom: 24px;
+}
+.story-lead img {
+  height: 58vh;
+}
+.story-lead h1 {
+  font-size: clamp(54px, 5.15vw, 100px);
+}
+.mission > div + div {
+  border-left: 1px solid var(--champagne);
+  padding-left: 5vw;
+}
+.folio .row {
+  gap: 3vw;
+  padding-block: 22px;
+  border-color: var(--hair);
+  transition: background 0.3s;
+}
+.folio .row:hover,
+.teachers a:hover {
+  background: var(--stone);
+}
+.folio .row h3 {
+  margin: 6px 0;
+}
+.folio .row img {
+  width: clamp(85px, 14vw, 225px);
+  height: 105px;
+  object-fit: cover;
+}
+.month-nav {
+  max-width: 720px;
+  margin: 30px auto 20px;
+}
+.calendar {
+  max-width: 960px;
+  margin: auto;
+  background: var(--cream);
+}
+.calendar button[aria-pressed="true"],
+.folio button[aria-pressed="true"],
+.academy-nav [aria-current] {
+  background: var(--forest);
+  color: var(--cream);
+  text-decoration: none;
+}
+.folio .buttons button,
+.course-info .flow button,
+.academy-nav a {
+  padding: 10px 14px;
+  font-size: 14px;
+}
+.folio .buttons {
+  gap: 10px 22px;
+}
+.folio input:not([type="checkbox"]),
+.folio select,
+.folio textarea {
+  color: var(--text);
+  border-color: var(--antique);
+  min-width: 0;
+}
+.folio input::placeholder,
+.folio textarea::placeholder {
+  color: #4f574f;
+}
+.folio form,
+.teachers a {
+  background: var(--cream);
+  padding: clamp(24px, 3vw, 55px);
+  border-top: 2px solid var(--antique);
+  font-size: 14px;
+}
+.folio form h3 {
+  margin: 0;
+}
+.folio form label {
+  line-height: 1.6;
+}
+.folio form .btn,
+.folio .btn {
+  background: var(--forest);
+  color: var(--cream);
+}
+.folio .btn:hover {
+  background: var(--deep);
+  color: var(--champagne);
+}
+.folio form output {
+  font-weight: 600;
+}
+.academy-cover {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(65px, 7vw, 130px) var(--edge);
+}
+.academy-cover img {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 62%;
+  height: 100%;
+  mask-image: linear-gradient(90deg, transparent, black 70%);
+  z-index: -1;
+}
+.academy-cover p {
+  max-width: 40%;
+}
+.academy-nav {
+  padding: 14px var(--edge);
+  gap: 8px;
+  background: var(--cream);
+  border-block: 1px solid var(--hair);
+}
+.dances article {
+  margin-top: 30px;
+}
+.dances article:nth-of-type(2) img,
+.portfolio.amphitheatre > a {
+  order: 2;
+}
+.dances article img {
+  height: clamp(340px, 35vw, 650px);
+}
+.dances article:first-of-type img {
+  width: 78%;
+  margin: auto;
+}
+.music-index {
+  grid-template-columns: 40fr 60fr;
+  align-items: start;
+  margin-top: 36px;
+}
+.music-index button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 20px;
+  width: 100%;
+  padding: 18px 8px;
+  border-top: 1px solid #d5b77a80;
+  font: 500 clamp(24px, 2.45vw, 50px)/1 var(--serif);
+}
+.music-index article > div {
+  position: relative;
+  height: clamp(280px, 28vw, 520px);
+}
+.music-index figure {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.75s;
+}
+.music-index figure img {
+  height: 100%;
+  object-fit: contain;
+  background: #12251d;
+}
+.teachers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 28px;
+}
+.teachers h3 {
+  font-size: clamp(25px, 2.15vw, 40px);
+}
+.course-info table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+.course-info :is(td, th) {
+  border-bottom: 1px solid var(--antique);
+  padding: 18px 8px;
+  line-height: 1.5;
+}
+.course-info label {
+  display: block;
+  max-width: 300px;
+}
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  margin-top: 26px;
+  gap: 8px;
+}
+.week > div {
+  background: var(--cream);
+  padding: 14px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.week a,
+.week span {
+  display: block;
+}
+.week a {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hair);
+  font-weight: 600;
+}
+.week span {
+  margin-top: 8px;
+  font-weight: 400;
+}
+.portfolio img,
+.volunteering img {
+  height: clamp(350px, 37vw, 630px);
+}
+.portfolio.vedika-auditorium {
+  grid-template-columns: 1.6fr 1fr;
+}
+.portfolio.amphitheatre {
+  grid-template-columns: 1fr 1.5fr;
+}
+.atelier-full > a {
+  padding-block: 32px;
+  border-top: 1px solid var(--hair);
+}
+.atelier-full a:nth-child(even) figure {
+  order: 2;
+}
+.atelier-full img {
+  aspect-ratio: 1.5;
+}
+.atelier-full a:nth-child(2) img {
+  aspect-ratio: 1.1;
+}
+.atelier-full a:nth-child(3) {
+  display: block;
+}
+.atelier-full a:nth-child(3) img {
+  height: 42vw;
+  margin-bottom: 20px;
+}
+.exhibit h1 {
+  font-size: clamp(54px, 8vw, 155px);
+}
+.fest h1 em {
+  color: var(--champagne);
+}
+.exhibit .buttons:has(+ .gallery) {
+  display: none;
+}
+.exhibit .gallery {
+  columns: 1;
+  display: flex;
+  gap: 18px;
+}
+.exhibit .gallery button {
+  flex: 1;
+}
+.exhibit .gallery button img {
+  aspect-ratio: auto;
+  height: clamp(325px, 48vw, 810px);
+  object-fit: cover;
+}
+.exhibit.space-view .gallery button img {
+  height: 36vw;
+}
+.space-view .gallery button + button {
+  flex: 0.5;
+}
+.folio .gallery button {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.folio .lightbox {
+  background: var(--footer);
+  color: var(--ivory);
+  padding: 24px var(--edge);
+}
+.lightbox .buttons {
+  margin: 0 0 16px;
+}
+.lightbox .poster {
+  height: 76vh;
+}
+.contact-piece .split {
+  display: block;
+}
+.contact-piece .flow {
+  font-size: 14px;
+}
+.reading {
+  max-width: 850px;
+  margin: auto;
+  min-height: 65vh;
+}
+.museum-pages .reading {
+  padding-inline: 24px;
+}
+.reading p {
+  max-width: 100%;
+  font-size: 18px;
+  line-height: 1.9;
+}
+.find > input {
+  font: 500 clamp(30px, 4vw, 64px) var(--serif);
+}
+.find > div > h3 {
+  padding: 20px 0;
+  margin-top: 30px;
+  color: var(--forest);
+}
+.find .row {
+  padding: 12px 0;
+}
+.find .row img {
+  height: 60px;
+  width: 94px;
+}
+.find .row h3 {
+  font-size: 28px;
+}
+.museum-pages .folio.record > .split {
+  align-items: start;
+}
+.record .split .poster {
+  height: auto;
+  max-height: 72vh;
+  object-fit: contain;
+}
+.record.events .split > div {
+  padding: 4vw;
+  background: var(--stone);
+}
+@media (max-width: 1050px) {
+  .teachers {
+    grid-template-columns: 1fr 1fr;
+  }
+  .week {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .room-note {
+    width: 46%;
+  }
+  .atelier-sample > a:not(:first-child) {
+    grid-template-columns: 1fr;
+  }
+  .atelier-sample > a:not(:first-child) img {
+    aspect-ratio: 2;
+  }
+  .atelier-sample > a:first-child img {
+    aspect-ratio: 0.8;
+  }
+  .atelier-sample > a:last-child {
+    margin: 0;
+  }
+  .heritage-page .atelier h3 {
+    font-size: 24px;
+  }
+  .join-piece > div {
+    padding: 28px;
+  }
+  .heritage-page .join-piece h2 {
+    font-size: 33px;
+  }
+  .album {
+    gap: 10px;
+  }
+}
+@media (max-width: 760px) {
+  .museum-pages .folio,
+  .heritage-page .folio {
+    padding: 36px var(--edge);
+  }
+  .folio h1,
+  .academy-cover h1 {
+    font-size: clamp(39px, 11vw, 66px);
+  }
+  .folio h2,
+  .heritage-page .folio h2 {
+    font-size: clamp(35px, 9vw, 50px);
+  }
+  .folio h3 {
+    font-size: 29px;
+  }
+  .folio small {
+    font-size: 10px;
+  }
+  .founder-piece,
+  .side-by-side,
+  .mission,
+  .music-index,
+  .dances article,
+  .folio.portfolio,
+  .pair > div,
+  .atelier-full a,
+  .atelier-sample,
+  .heritage-page .join-piece,
+  .teachers {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .founder-piece img {
+    height: 260px;
+  }
+  .founder-piece > div {
+    padding-left: 20px;
+  }
+  .founder-piece blockquote:before {
+    font-size: 48px;
+  }
+  .title-line {
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .architecture-stage {
+    display: grid;
+    grid-template-rows: 230px auto;
+    min-height: auto;
+  }
+  .room-frame {
+    inset: 0;
+    grid-row: 1;
+    grid-column: 1;
+  }
+  .room-note {
+    width: 100%;
+    grid-row: 2;
+    grid-column: 1;
+    padding: 24px;
+  }
+  .stepper {
+    gap: 8px;
+    justify-content: space-between;
+  }
+  .atelier-sample > a:first-child {
+    grid-row: auto;
+  }
+  .atelier-sample > a:first-child img {
+    aspect-ratio: 1.5;
+  }
+  .atelier-sample > a:not(:first-child) {
+    grid-template-columns: 36% 1fr;
+    gap: 14px;
+  }
+  .atelier-sample > a:not(:first-child) img {
+    aspect-ratio: 0.9;
+  }
+  .heritage-page .atelier h3 {
+    font-size: 22px;
+  }
+  .jump {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .photo-wall {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 138px);
+    gap: 6px;
+  }
+  .photo-wall a:nth-child(2) {
+    grid-column: auto;
+  }
+  .photo-wall a:last-child {
+    grid-column: span 2;
+  }
+  .photo-wall span {
+    font-size: 11px;
+    padding: 32px 8px 12px;
+  }
+  .heritage-page .join-piece {
+    gap: 0;
+    padding: 0;
+  }
+  .join-piece > img {
+    height: 210px;
+    min-height: 0;
+  }
+  .story-lead img,
+  .portfolio img,
+  .volunteering img,
+  .dances article img {
+    height: 280px;
+  }
+  .mission > div + div {
+    padding: 0;
+    border: 0;
+    border-top: 1px solid var(--champagne);
+  }
+  .folio .row {
+    gap: 14px;
+    font-size: 12px;
+  }
+  .folio .row div {
+    min-width: 0;
+  }
+  .folio .row img {
+    height: 74px;
+    width: 62px;
+  }
+  .folio .row h3,
+  .find .row h3 {
+    font-size: 23px;
+  }
+  .folio .buttons,
+  .flow {
+    gap: 10px 14px;
+  }
+  .folio .buttons button,
+  .academy-nav a {
+    font-size: 13px;
+    padding: 9px;
+  }
+  .academy-cover img {
+    width: 100%;
+    opacity: 0.45;
+  }
+  .academy-cover p {
+    max-width: 100%;
+  }
+  .academy-nav {
+    gap: 0;
+  }
+  .dances article:nth-of-type(2) img,
+  .portfolio.amphitheatre > a,
+  .atelier-full a:nth-child(even) figure {
+    order: 0;
+  }
+  .course-info table {
+    font-size: 12px;
+    table-layout: fixed;
+  }
+  .course-info :is(td, th) {
+    padding: 12px 4px;
+    overflow-wrap: anywhere;
+  }
+  .week {
+    grid-template-columns: 1fr;
+  }
+  .week > div:not(:has(a)) {
+    display: none;
+  }
+  .folio form {
+    padding: 22px 16px;
+    min-width: 0;
+  }
+  .exhibit .gallery {
+    display: block;
+  }
+  .exhibit .gallery button img,
+  .exhibit.space-view .gallery button img {
+    height: 60vw;
+  }
+  .fest h1 {
+    font-size: 10vw;
+  }
+  .lightbox .buttons {
+    gap: 2px;
+  }
+  .folio .lightbox .poster {
+    height: 60vh;
+  }
+  .folio .calendar button {
+    padding: 12px 0;
+    font-size: 13px;
+  }
+}
+
+.museum-pages .pair > div:has(article:only-child) {
+  display: block;
+}
+.museum-pages .pair article:only-child {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+}
+.museum-pages .pair article:only-child img {
+  aspect-ratio: 1.6;
+}
+.museum-pages .pair article:only-child figure {
+  height: 100%;
+}
+.museum-pages .pair article:only-child figure img {
+  height: 100%;
+}
+.museum-pages .pair article:has(img[src$="/37.webp"]) {
+  background: var(--cream);
+  color: var(--forest);
+}
+.museum-pages .pair article:has(img[src$="/37.webp"]) small {
+  color: var(--forest);
+}
+.archive-feature {
+  margin: 0 var(--edge) 28px;
+  position: relative;
+}
+.archive-feature img {
+  width: 100%;
+  height: clamp(220px, 26vw, 490px);
+  object-fit: cover;
+}
+.archive-feature a {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: var(--forest);
+  color: var(--ivory);
+  padding: 18px 22px;
+}
+.archive-gallery .gallery button:nth-child(5n + 2) img {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.archive-gallery .gallery button:nth-child(7n + 3) img {
+  aspect-ratio: 1.85;
+  object-fit: cover;
+}
+.folio form label:not(:has([type="checkbox"])) {
+  display: grid;
+  gap: 2px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.folio form label input,
+.folio form textarea {
+  font-weight: 400;
+  font-size: 16px;
+}
+.folio .contact-piece .split {
+  gap: 0;
+}
+.contact-piece form {
+  border-left: 1px solid var(--antique);
+}
+.folio .calendar button {
+  min-width: 0;
+}
+.heritage-page .room-note h3 {
+  margin: 12px 0;
+  font-size: clamp(34px, 3.25vw, 62px);
+}
+@media (max-width: 760px) {
+  .museum-pages .pair article:only-child {
+    display: block;
+  }
+  .archive-gallery .gallery {
+    columns: 2;
+    column-gap: 12px;
+  }
+  .archive-gallery .gallery button {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+  .archive-gallery .gallery img {
+    margin-bottom: 6px;
+  }
+  .teachers a {
+    padding: 18px;
+  }
+  .stepper {
+    flex-wrap: nowrap;
+  }
+  .folio .buttons.event-types {
+    gap: 2px;
+  }
+  .folio .buttons.event-links {
+    font-size: 13px;
+  }
+}

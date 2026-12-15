@@ -1,0 +1,762 @@
+.edition {
+  --paper: #fffcf5;
+  --ink: #283652;
+  --pine: #344769;
+  --accent: #99442f;
+  --muted: #555e70;
+  --line: #dbd5c8;
+  --mist: #edf1f6;
+  --leaf: #a44832;
+  --sage: #e3bda1;
+  --margin: max(6vw, (100vw - 1550px)/2);
+  --peach: #f6e8dc;
+  --gap: clamp(56px, 6vw, 110px);
+  background: var(--paper);
+  color: var(--ink);
+}
+.edition .utility {
+  background: #e9eff5;
+  color: var(--ink);
+  height: 34px;
+  padding-inline: var(--margin);
+}
+.edition header.solid {
+  transform: translateY(-34px);
+}
+.edition nav {
+  height: 80px;
+  padding-inline: var(--margin);
+}
+.edition .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.edition .brand span {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  line-height: 1.45;
+  border-left: 1px solid var(--line);
+  padding-left: 12px;
+}
+.edition footer .brand span {
+  display: none;
+}
+.edition .logo {
+  width: 96px;
+  filter: brightness(0) saturate(100%) invert(19%) sepia(25%) saturate(979%)
+    hue-rotate(180deg) brightness(94%);
+}
+.edition .plan,
+.museum .ticket {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  border: none;
+  padding: 15px 22px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 14px;
+  font-weight: 550;
+}
+.edition .plan:hover,
+.museum .ticket:hover {
+  background: var(--accent);
+  text-decoration: none;
+}
+.edition .links {
+  gap: 2vw;
+}
+.edition footer.compact {
+  padding-inline: var(--margin);
+  background: #e5eaf0;
+}
+.edition .inner {
+  padding: 130px var(--margin) var(--gap);
+}
+.edition .inner > h1 {
+  font-size: clamp(48px, 6vw, 108px);
+}
+.edition .row:hover {
+  background: var(--mist);
+  text-decoration: none;
+}
+.museum {
+  padding-top: 114px;
+}
+.museum section {
+  padding: var(--gap) var(--margin);
+  border: 0;
+}
+.museum small {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 0.17em;
+}
+.museum h2 {
+  font-size: clamp(46px, 5vw, 90px);
+  line-height: 0.98;
+  margin: 22px 0;
+}
+.museum h3 {
+  font-size: clamp(30px, 3.1vw, 58px);
+}
+.museum p {
+  font-size: clamp(15px, 1.12vw, 19px);
+  color: var(--muted);
+  line-height: 1.75;
+  margin: 20px 0 28px;
+}
+.museum figure {
+  margin: 0;
+}
+.museum img {
+  width: 100%;
+  object-fit: cover;
+}
+.museum .cover {
+  background: linear-gradient(110deg, #f8eee1 0%, #fcf6ec 52%, #f1e1d3 100%);
+  display: grid;
+  grid-template-columns: 52fr 48fr;
+  align-items: center;
+  min-height: calc(95svh - 114px);
+  padding-block: clamp(42px, 5vh, 86px);
+  overflow: hidden;
+}
+.prologue {
+  z-index: 1;
+}
+.prologue .petal {
+  width: 34px;
+  stroke-width: 2.5;
+}
+.prologue h1 {
+  font-size: min(7.22vw, 129px);
+  letter-spacing: -0.052em;
+  line-height: 1;
+  margin: 26px 0;
+}
+.prologue h1 > * {
+  display: block;
+}
+.prologue p {
+  max-width: min(36vw, 470px);
+  font-size: clamp(16px, 1.27vw, 21px);
+}
+.museum-actions,
+.reel,
+.section-cap,
+.space-copy,
+.past-programme > a,
+.arts-band,
+.arts-band a,
+.syllabus button,
+.workshop-grid h3 {
+  display: flex;
+  align-items: center;
+}
+.museum-actions {
+  flex-wrap: wrap;
+  gap: 20px 30px;
+}
+.museum .more {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding-block: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--accent);
+}
+.museum .more:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+.reel {
+  gap: 14px;
+  letter-spacing: 0.1em;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.prologue .reel {
+  margin-top: clamp(32px, 7vh, 94px);
+}
+.reel i {
+  width: 96px;
+  height: 2px;
+}
+.reel button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #28365266;
+}
+.reel button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.reel svg {
+  width: 20px;
+  stroke-width: 1.4;
+}
+.hero-art {
+  position: relative;
+  isolation: isolate;
+  margin-left: 3vw;
+}
+.hero-art > .petal {
+  position: absolute;
+  width: 80%;
+  right: -29%;
+  top: -15%;
+  color: #be785a;
+  opacity: 0.44;
+  z-index: -1;
+}
+.hero-art > a {
+  display: block;
+  border-radius: 48% 48% 1px 1px / 40% 40% 1px 1px;
+  overflow: hidden;
+}
+.hero-art img {
+  height: clamp(450px, 67svh, 800px);
+  animation: appear 0.65s;
+}
+.hero-art div {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  margin-top: 14px;
+  color: var(--muted);
+}
+.hero-art span {
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 10px;
+}
+.arts-band {
+  justify-content: space-between;
+  gap: 20px;
+  padding: 32px var(--margin);
+  border-bottom: 1px solid var(--line);
+}
+.arts-band a {
+  gap: 14px;
+  font: 500 clamp(26px, 2.8vw, 52px) var(--serif);
+  letter-spacing: -0.04em;
+}
+.arts-band .petal {
+  width: 25px;
+  color: var(--accent);
+  stroke-width: 2;
+}
+.story-book,
+.agenda,
+.school-grid,
+.community,
+.postscript,
+.festival-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7vw;
+  align-items: center;
+}
+.building {
+  position: relative;
+  padding: 0 11% 11% 0;
+}
+.building img:first-child {
+  aspect-ratio: 1.1;
+}
+.building img + img {
+  width: 42%;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  aspect-ratio: 1;
+  border: 8px solid var(--paper);
+}
+.museum .dedication {
+  display: grid;
+  grid-template-columns: 1fr 2.1fr;
+  gap: 6vw;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--mist);
+  padding-block: 38px;
+}
+.dedication > img {
+  align-self: end;
+  max-height: 350px;
+  object-fit: contain;
+  margin-bottom: -38px;
+}
+.dedication blockquote {
+  font: italic 500 clamp(28px, 2.8vw, 54px)/1.13 var(--serif);
+  letter-spacing: -0.02em;
+  margin: 20px 0;
+}
+.dedication div {
+  z-index: 1;
+}
+.dedication p {
+  margin: 4px 0 14px;
+  font-size: 13px;
+}
+.dedication .petal {
+  width: 29%;
+  position: absolute;
+  right: -15%;
+  top: -12%;
+  opacity: 0.09;
+}
+.agenda h2 {
+  margin-bottom: 0;
+}
+.agenda p {
+  margin-top: 0;
+}
+.school {
+  background: var(--peach);
+}
+.school-grid {
+  margin: 42px 0 25px;
+  align-items: start;
+  grid-template-columns: 1fr 1.2fr;
+}
+.syllabus button {
+  width: 100%;
+  border-top: 1px solid #cdbfb0;
+  gap: 16px;
+  padding: 15px 0;
+  font: 500 clamp(27px, 2.55vw, 48px) var(--serif);
+  letter-spacing: -0.035em;
+  text-align: left;
+}
+.syllabus button:last-child {
+  border-bottom: 1px solid #cdbfb0;
+}
+.syllabus button span {
+  font:
+    12px "Manrope Variable",
+    sans-serif;
+}
+.syllabus svg {
+  margin-left: auto;
+}
+.syllabus button[aria-pressed="true"] {
+  color: var(--accent);
+  text-decoration: none;
+  font-style: italic;
+}
+.course-focus {
+  animation: appear 0.45s;
+}
+.course-focus img {
+  aspect-ratio: 1.7;
+}
+.course-focus p {
+  margin: 8px 0 10px;
+  font-size: 14px;
+}
+.section-cap,
+.space-copy {
+  justify-content: space-between;
+  gap: 24px;
+}
+.section-cap {
+  margin-bottom: 34px;
+}
+.section-cap h2 {
+  margin-bottom: 0;
+}
+.rooms img {
+  height: clamp(320px, 40vw, 680px);
+  animation: appear 0.45s;
+}
+.space-copy {
+  margin-top: 20px;
+}
+.space-copy p {
+  margin: 8px 0;
+}
+.studio {
+  background: var(--mist);
+}
+.workshop-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 32px 24px;
+}
+.workshop-grid a {
+  grid-column: span 2;
+}
+.workshop-grid a:nth-child(-n + 2) {
+  grid-column: span 3;
+}
+.workshop-grid img {
+  aspect-ratio: 1.93;
+}
+.workshop-grid h3 {
+  font-size: clamp(24px, 2.15vw, 40px);
+  justify-content: space-between;
+  gap: 8px;
+}
+.workshop-grid svg {
+  flex-shrink: 0;
+}
+.festival-duo {
+  gap: 4vw;
+  align-items: start;
+}
+.festival-duo figure {
+  margin: 26px 0;
+}
+.festival-duo img {
+  aspect-ratio: 1.42;
+}
+.festival-duo p {
+  margin: 12px 0;
+}
+.photo-book {
+  background: #f7efe6;
+}
+.photo-book .buttons button {
+  font-size: 14px;
+}
+.photo-book .gallery button {
+  font-size: 14px;
+}
+.photo-book .gallery img {
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+.photo-book .gallery button:nth-child(1),
+.photo-book .gallery button:nth-child(4),
+.photo-book .gallery button:nth-child(5) {
+  break-inside: avoid;
+}
+.photo-book .gallery button:is(:first-child, :nth-child(4), :nth-child(5)) img {
+  aspect-ratio: 1.05;
+}
+.past-programme > a {
+  border-top: 1px solid var(--line);
+  gap: 4vw;
+  padding: 18px 0;
+}
+.past-programme time {
+  color: var(--accent);
+  min-width: 110px;
+}
+.past-programme > a small {
+  margin-left: auto;
+}
+.museum .community {
+  padding: 0;
+  background: var(--mist);
+  gap: 5vw;
+}
+.community > div {
+  padding-right: var(--margin);
+}
+.community img {
+  height: clamp(330px, 29vw, 580px);
+}
+.postscript form {
+  margin-top: 8px;
+  gap: 14px;
+}
+.postscript label,
+.postscript form > a {
+  font-size: 13px;
+}
+.postscript .btn {
+  padding: 12px 15px;
+}
+@media (max-width: 1200px) {
+  .edition .links {
+    display: none;
+  }
+  .museum .cover {
+    min-height: auto;
+    padding-block: 60px;
+  }
+  .hero-art img {
+    height: 52vw;
+  }
+  .museum-actions {
+    gap: 18px;
+  }
+  .prologue .reel {
+    margin-top: 36px;
+  }
+  .museum .ticket {
+    padding: 13px 15px;
+    gap: 10px;
+  }
+  .edition .actions {
+    gap: 22px;
+  }
+}
+@media (max-width: 760px) {
+  .edition .utility {
+    display: none;
+  }
+  .edition header.solid {
+    transform: none;
+  }
+  .edition nav {
+    height: 68px;
+  }
+  .edition .logo {
+    width: 78px;
+  }
+  .edition .brand span {
+    font-size: 9px;
+    padding-left: 8px;
+  }
+  .edition .brand {
+    gap: 8px;
+  }
+  .edition .actions {
+    gap: 16px;
+  }
+  .museum {
+    padding-top: 68px;
+  }
+  .edition .inner {
+    padding-top: 82px;
+  }
+  .museum section {
+    padding-block: 44px;
+  }
+  .museum .cover,
+  .story-book,
+  .agenda,
+  .school-grid,
+  .community,
+  .postscript,
+  .festival-duo {
+    grid-template-columns: 100%;
+    gap: 28px;
+  }
+  .museum .cover {
+    padding: 30px var(--margin) 22px;
+    gap: 22px;
+  }
+  .prologue h1 {
+    font-size: 11.9vw;
+    line-height: 0.96;
+    margin: 16px 0;
+  }
+  .museum small {
+    font-size: 9px;
+    letter-spacing: 0.14em;
+  }
+  .prologue .petal {
+    width: 24px;
+  }
+  .prologue p {
+    font-size: 14px;
+    line-height: 1.55;
+    margin: 14px 0 20px;
+    max-width: 100%;
+  }
+  .museum .ticket,
+  .museum .more {
+    font-size: 12px;
+    gap: 8px;
+  }
+  .prologue .reel {
+    position: absolute;
+    bottom: 18px;
+    right: var(--margin);
+    margin: 0;
+    gap: 12px;
+  }
+  .prologue .reel i,
+  .prologue .reel span,
+  .prologue .reel {
+    font-size: 0;
+  }
+  .prologue .reel i,
+  .prologue .reel span {
+    display: none;
+  }
+  .prologue .reel button {
+    width: 38px;
+    height: 38px;
+  }
+  .museum .cover {
+    position: relative;
+  }
+  .hero-art {
+    margin: 0;
+  }
+  .hero-art img {
+    height: clamp(240px, 74vw, 400px);
+  }
+  .hero-art > a {
+    border-radius: 46% 46% 0 0 / 35% 35% 0 0;
+  }
+  .hero-art div {
+    width: calc(100% - 110px);
+    min-height: 26px;
+    font-size: 11px;
+  }
+  .arts-band {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px 6px;
+    padding-block: 20px;
+  }
+  .arts-band a {
+    font-size: clamp(17px, 4.8vw, 26px);
+    gap: 5px;
+  }
+  .arts-band .petal {
+    width: 14px;
+  }
+  .museum h2 {
+    font-size: clamp(37px, 9vw, 52px);
+    margin-top: 14px;
+  }
+  .building img:first-child {
+    aspect-ratio: 1.55;
+  }
+  .museum .dedication {
+    grid-template-columns: 1fr;
+    padding-bottom: 0;
+    gap: 12px;
+  }
+  .dedication > img {
+    grid-row: 2;
+    height: 180px;
+    margin: 0;
+  }
+  .dedication .petal {
+    width: 70%;
+  }
+  .agenda p {
+    margin-bottom: 15px;
+  }
+  .school-grid {
+    margin: 20px 0;
+  }
+  .syllabus {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 12px;
+  }
+  .syllabus button {
+    font-size: clamp(19px, 5vw, 26px);
+    padding: 10px 0;
+    gap: 5px;
+  }
+  .syllabus button span {
+    display: none;
+  }
+  .syllabus svg {
+    width: 13px;
+    flex-shrink: 0;
+  }
+  .syllabus button:last-child {
+    border-bottom: 0;
+  }
+  .section-cap,
+  .space-copy {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .section-cap {
+    margin-bottom: 20px;
+  }
+  .rooms img {
+    height: 63vw;
+  }
+  .workshop-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .workshop-grid a {
+    display: grid;
+    grid-template-columns: 34% 1fr;
+    gap: 14px;
+    align-items: center;
+  }
+  .workshop-grid img {
+    aspect-ratio: 1.2;
+  }
+  .workshop-grid h3 {
+    font-size: 22px;
+    margin: 0;
+  }
+  .festival-duo figure {
+    margin: 14px 0;
+  }
+  .festival-duo img {
+    aspect-ratio: 1.8;
+  }
+  .photo-book .gallery {
+    columns: 2;
+    column-gap: 14px;
+  }
+  .photo-book .gallery button {
+    font-size: 12px;
+    margin-bottom: 17px;
+  }
+  .photo-book .gallery img {
+    margin-bottom: 8px;
+  }
+  .past-programme > a {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px;
+  }
+  .past-programme h3 {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+    font-size: 26px;
+  }
+  .past-programme > a small {
+    display: none;
+  }
+  .past-programme time {
+    font-size: 13px;
+  }
+  .museum .community {
+    padding-bottom: 36px;
+  }
+  .community > div {
+    padding-inline: var(--margin);
+  }
+  .community img {
+    height: 60vw;
+  }
+}
+
+@media (max-width: 760px) {
+  .edition nav .plan {
+    display: none;
+  }
+  .edition .brand span {
+    line-height: 1.3;
+  }
+  .hero-art > .petal {
+    top: -7%;
+    width: 66%;
+  }
+  .museum .photo-book dialog {
+    padding-top: 28px;
+  }
+}
